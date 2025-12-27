@@ -1,55 +1,52 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT
+Version change: N/A → 1.0.0
+Added sections:
+- Core Principles (6 principles including Spec-First Development, Accuracy and Consistency, Reusability and Modularity, Technical Standards Compliance, User Experience and Personalization, Quality and Integrity)
+- Key Standards
+- Development Workflow and Constraints
+- Governance
+Modified sections: N/A
+Removed sections: N/A
+Templates requiring updates:
+- ✅ .specify/templates/plan-template.md (updated Constitution Check section)
+- ⚠️ .specify/templates/spec-template.md (may need requirements alignment - no changes required)
+- ⚠️ .specify/templates/tasks-template.md (may need task categorization updates - no changes required)
+- ⚠️ README.md (not found - no changes required)
+Follow-up TODOs: None
+-->
+
+# AI-Spec–Driven Unified Technical Book with Embedded RAG Chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-First Development (NON-NEGOTIABLE)
+Spec-first development using Spec-Kit Plus and Claude Code: All features must be defined in specifications before implementation; Specifications must be complete and approved before any code is written; Use Claude Code subagents and agent skills for implementation.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Accuracy and Consistency
+Accuracy and consistency between book content and chatbot responses: All content must be factually accurate and consistent across the book and RAG chatbot; No hallucinated content in chatbot responses (RAG-only grounding); Developer-focused clarity for software engineering audience.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Reusability and Modularity
+Reusability via agents, subagents, and skills: Claude Code subagents and agent skills must be reusable and documented; Personalization and accessibility through auth, localization, and user profiling; Clean separation of specs, content, agents, and backend services.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Technical Standards Compliance
+Technical standards using specified technology stack: Book authored using Docusaurus and deployed on GitHub Pages; All content generated and structured via Spec-Kit Plus specifications; RAG stack must use OpenAI Agents/ChatKit SDKs, FastAPI backend, Neon Serverless Postgres, Qdrant Cloud (Free Tier).
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### User Experience and Personalization
+User experience with authentication and personalization: Authentication implemented using better-auth.com; User profiling collected at signup (software + hardware background); Chapter-level controls for personalizing content per logged-in user and translating chapter content into Urdu on demand.
 
-### [PRINCIPLE_6_NAME]
+### Quality and Integrity
 
+Quality and integrity with single unified repository: Single unified repository with clean separation of concerns; Cloud services limited to free tiers where specified; No hallucinated content in chatbot responses (RAG-only grounding).
 
-[PRINCIPLE__DESCRIPTION]
+## Key Standards
+Technology stack requirements and architectural constraints: Book authored using Docusaurus and deployed on GitHub Pages; All content generated and structured via Spec-Kit Plus specifications; Embedded RAG chatbot must answer global book-level questions and questions constrained to user-selected text only; RAG stack must use OpenAI Agents/ChatKit SDKs, FastAPI backend, Neon Serverless Postgres, Qdrant Cloud (Free Tier); Claude Code subagents and agent skills must be reusable and documented; Authentication implemented using better-auth.com; User profiling collected at signup (software + hardware background); Chapter-level controls for personalizing content per logged-in user and translating chapter content into Urdu on demand.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow and Constraints
+Development practices and project constraints: Spec-first development using Spec-Kit Plus and Claude Code; Accuracy and consistency between book content and chatbot responses; Developer-focused clarity (software engineering audience); Reusability via agents, subagents, and skills; Personalization and accessibility (auth, localization, user profiling); Single unified repository; Cloud services limited to free tiers where specified; Clean separation of specs, content, agents, and backend services; No hallucinated content in chatbot responses (RAG-only grounding).
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All development must comply with these principles: Spec-first approach using Spec-Kit Plus and Claude Code; Accuracy and consistency in all content and responses; Technical standards compliance with specified technology stack; Quality and integrity in implementation; Adherence to constraints and success criteria. Amendments to this constitution require explicit documentation and approval.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-25 | **Last Amended**: 2025-12-25

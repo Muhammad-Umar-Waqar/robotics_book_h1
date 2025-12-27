@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch --all --prune)",
+      "Bash(mkdir -p specs/1-digital-twin-sim)",
+      "Bash(powershell -ExecutionPolicy Bypass -File .specify/scripts/powershell/update-agent-context.ps1 -AgentType claude)",
+      "Bash(powershell -ExecutionPolicy Bypass -File .specify/scripts/powershell/check-prerequisites.ps1 -Json)",
+      "Bash(powershell -ExecutionPolicy Bypass -File .specify/scripts/powershell/check-prerequisites.ps1 -Json -RequireTasks -IncludeTasks)",
+      "Bash(mkdir -p frontend_book/docs/module-3-ai-robot-brain)",
+      "Bash(npm run build)",
+      "Bash(npm install)",
+      "Bash(npm audit fix)",
+      "Bash(dir)",
+      "Bash(.specify/scripts/powershell/check-prerequisites.ps1 -Json -RequireTasks -IncludeTasks)",
+      "Bash(npm install prism-react-renderer)",
+      "Bash(npx docusaurus build)",
+      "Bash(npm install prism-react-renderer/themes)",
+      "Bash(node -e \"console.log\\(require\\(''prism-react-renderer''\\)\\)\")",
+      "Bash(node -e \"console.log\\(Object.keys\\(require\\(''prism-react-renderer''\\).themes\\)\\)\")",
+      "Bash(.specify/scripts/powershell/create-new-feature.ps1 -Json \"Module 4: Vision-Language-Action \\(VLA\\)\n\nTarget audience:\n- AI engineers and robotics students working on autonomous humanoids\n\nFocus:\n- Convergence of LLMs, perception, and robotic action\n- Translating human intent into physical behavior\n\nChapters \\(Docusaurus\\):\n1. Voice-to-Action Interfaces\n   - Speech-to-text using OpenAI Whisper\n   - Command parsing for robot control\n\n2. LLM-Based Cognitive Planning\n   - Translating natural language goals into action sequences\n   - Mapping plans to ROS 2 behaviors\n\n3. Capstone: The Autonomous Humanoid\n   - End-to-end VLA pipeline\n   - Voice command → planning → navigation → manipulation\" --number 3 --short-name \"vla-integration\")",
+      "Bash(mkdir -p frontend_book/docs/module-4-vla-integration)",
+      "Bash(npx serve build)",
+      "Bash(.specify/scripts/powershell/check-prerequisites.ps1 -Json)",
+      "Bash(dir frontend_book)",
+      "Bash(dir frontend_bookbuild)",
+      "Bash(npm start)",
+      "Bash(netstat -ano)",
+      "Bash(findstr LISTENING)",
+      "Bash(findstr :3000)",
+      "Bash(Get-NetTCPConnection -LocalPort 3000)",
+      "Bash(npx docusaurus start --port 3001)",
+      "Bash(mkdir -p frontend_book/src/pages)",
+      "Bash(taskkill /PID 28844 /F)",
+      "Bash(npx docusaurus start)",
+      "Bash(npx docusaurus start --port 3000 --host 0.0.0.0)",
+      "Bash(npx docusaurus start --port 3002)",
+      "Bash(git remote add origin https://github.com/Muhammad-Umar-Waqar/robotics_book_h1.git)",
+      "Bash(git add .)"
+    ]
+  }
+}

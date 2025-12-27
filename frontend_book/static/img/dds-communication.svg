@@ -1,0 +1,46 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <title>DDS Communication in ROS 2</title>
+  <desc>Diagram showing DDS-based communication with QoS settings</desc>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#f8f9fa"/>
+
+  <!-- DDS Layer -->
+  <rect x="50" y="50" width="500" height="300" fill="none" stroke="#3a0ca3" stroke-width="2" rx="10"/>
+  <text x="300" y="70" text-anchor="middle" fill="#3a0ca3" font-family="Arial" font-size="14" font-weight="bold">DDS Middleware</text>
+
+  <!-- Publishers -->
+  <rect x="80" y="120" width="100" height="40" fill="#4361ee" stroke="#3a0ca3" stroke-width="2" rx="5"/>
+  <text x="130" y="145" text-anchor="middle" fill="white" font-family="Arial" font-size="12">Publisher</text>
+
+  <rect x="80" y="220" width="100" height="40" fill="#4361ee" stroke="#3a0ca3" stroke-width="2" rx="5"/>
+  <text x="130" y="245" text-anchor="middle" fill="white" font-family="Arial" font-size="12">Publisher</text>
+
+  <!-- Subscribers -->
+  <rect x="420" y="120" width="100" height="40" fill="#f72585" stroke="#3a0ca3" stroke-width="2" rx="5"/>
+  <text x="470" y="145" text-anchor="middle" fill="white" font-family="Arial" font-size="12">Subscriber</text>
+
+  <rect x="420" y="220" width="100" height="40" fill="#f72585" stroke="#3a0ca3" stroke-width="2" rx="5"/>
+  <text x="470" y="245" text-anchor="middle" fill="white" font-family="Arial" font-size="12">Subscriber</text>
+
+  <!-- Communication arrows -->
+  <line x1="180" y1="140" x2="420" y2="140" stroke="#3a0ca3" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="180" y1="240" x2="420" y2="240" stroke="#3a0ca3" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- QoS Settings -->
+  <rect x="200" y="170" width="200" height="60" fill="#ff9e00" stroke="#3a0ca3" stroke-width="1" rx="5"/>
+  <text x="300" y="190" text-anchor="middle" fill="white" font-family="Arial" font-size="12" font-weight="bold">QoS Settings</text>
+  <text x="300" y="210" text-anchor="middle" fill="white" font-family="Arial" font-size="10">Reliability: RELIABLE</text>
+  <text x="300" y="225" text-anchor="middle" fill="white" font-family="Arial" font-size="10">Durability: VOLATILE</text>
+
+  <!-- Arrowhead marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7"
+      refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#3a0ca3"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" fill="#3a0ca3" font-family="Arial" font-size="16" font-weight="bold">DDS Communication in ROS 2</text>
+</svg>

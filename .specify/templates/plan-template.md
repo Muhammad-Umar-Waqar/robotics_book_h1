@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+This implementation must comply with the AI-Spec–Driven Unified Technical Book with Embedded RAG Chatbot Constitution:
+
+- Spec-first development using Spec-Kit Plus and Claude Code: All features must be defined in specifications before implementation
+- Accuracy and consistency between book content and chatbot responses: All content must be factually accurate and consistent
+- Technical standards compliance: Use specified technology stack (Docusaurus, OpenAI Agents/ChatKit SDKs, FastAPI, Neon Serverless Postgres, Qdrant Cloud)
+- Quality and integrity: No hallucinated content in chatbot responses (RAG-only grounding)
+- Adherence to constraints: Single unified repository, cloud services limited to free tiers where specified
 
 ## Project Structure
 
